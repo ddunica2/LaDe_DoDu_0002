@@ -27,7 +27,7 @@ Specific goals of this study :
 **Library preparation & sequencing**\
 
 | Sample Library | Number | Barcode | Kit                              | Instrument |
-|---------------|---------------|---------------|---------------|---------------|
+|----------------|--------|---------|----------------------------------|------------|
 | 24SC24         | 1      | BC001   | 10X Next-GEM Flex 4-plex library | Chromium X |
 | 24AT24         | 1      | BC002   | 10X Next-GEM Flex 4-plex library | Chromium X |
 | 20AT0          | 2      | BC001   | 10X Gem-X Flex 16-plex library   | Chromium X |
@@ -79,7 +79,8 @@ The deliverables include: 1) Extract immune cells and determine cluster markers.
 
 Create new R project directory: M:/IRR_Data/R/LaDe_DoDu_0002/
 
-See [Renv instructions](https://github.com/BHFBioCore/renv_instructions)
+This project is run using a Seurat conda environment on the Eddie HPC. See\
+`conda_env_yml/README.txt` for details.
 
 ## 7. R scripts running order
 
